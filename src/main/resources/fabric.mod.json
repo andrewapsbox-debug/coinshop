@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "coinshop",
+  "version": "1.0.0",
+  "name": "CoinShop",
+  "description": "Монеты, скупщик, огненное снаряжение и торговля между игроками",
+  "environment": "*",
+  "entrypoints": { "main": ["ru.coinshop.CoinShop"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
